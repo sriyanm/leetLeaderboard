@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T15:56:15.808Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T15:58:31.401Z",
   "counts": {
     "tam_members": {
       "easy": 85,
@@ -28,8 +28,8 @@
       "hard": 46
     },
     "whrui": {
-      "easy": 50,
-      "medium": 145,
+      "easy": 51,
+      "medium": 146,
       "hard": 24
     }
   },
