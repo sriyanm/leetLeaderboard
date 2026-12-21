@@ -8513,6 +8513,45 @@
         "tam_members",
         "rdubey78"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "counts": {
+        "tam_members": {
+          "easy": 85,
+          "medium": 230,
+          "hard": 45
+        },
+        "HoppeanRothbardian": {
+          "easy": 213,
+          "medium": 340,
+          "hard": 26
+        },
+        "epicgamer1234567890": {
+          "easy": 57,
+          "medium": 133,
+          "hard": 4
+        },
+        "Kcsk_37": {
+          "easy": 36,
+          "medium": 45,
+          "hard": 7
+        },
+        "truth101": {
+          "easy": 290,
+          "medium": 416,
+          "hard": 46
+        },
+        "whrui": {
+          "easy": 52,
+          "medium": 147,
+          "hard": 24
+        }
+      },
+      "manual": [
+        "tam_members",
+        "rdubey78"
+      ]
     }
   ]
 }
