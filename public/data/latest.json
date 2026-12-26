@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T14:29:15.224Z",
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T13:56:21.991Z",
   "counts": {
     "tam_members": {
       "easy": 85,
@@ -23,7 +23,7 @@
       "hard": 7
     },
     "truth101": {
-      "easy": 290,
+      "easy": 291,
       "medium": 417,
       "hard": 46
     },
